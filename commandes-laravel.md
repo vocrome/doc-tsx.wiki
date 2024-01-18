@@ -72,12 +72,25 @@ php artisan test  //Exécute les tests de l'application.
 ```bash
 php artisan queue:work  //Démarre le travail du gestionnaire de file d'attente.
 ```
-php artisan queue:work: Démarre le travail du gestionnaire de file d'attente.
-Environment Configuration:
+```bash
+php artisan queue:work  //Démarre le travail du gestionnaire de file d'attente.
+```
 
-php artisan env: Affiche l'environnement actuel.
-php artisan config:cache: Compile les fichiers de configuration en un seul fichier.
-Key Generation:
+**Environment Configuration:**
 
-php artisan key:generate: Génère une clé d'application secrète.
+```bash
+php artisan env  //Affiche l'environnement actuel.
+```
+```bash
+
+```
+```bash
+php artisan config:cache  //Compile les fichiers de configuration en un seul fichier.
+```
+
+**Key Generation:**
+```bash
+php artisan key:generate  //Génère une clé d'application secrète.
+```
+
 Ces commandes sont souvent utilisées dans le développement quotidien d'une application Laravel. Vous pouvez obtenir la liste complète des commandes en exécutant simplement php artisan dans votre terminal.
