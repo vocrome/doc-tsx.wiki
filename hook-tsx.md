@@ -18,7 +18,7 @@ Les hooks React sont des fonctions spéciales introduites dans React 16.8 qui pe
 
 Exemple avec `useState` :
 
-```bash
+```tsx
 import React, { useState } from 'react';
 
 const MyComponent: React.FC = () => {
@@ -38,7 +38,7 @@ const MyComponent: React.FC = () => {
  En dehors des hooks React intégrés, vous pouvez également créer vos propres hooks personnalisés pour réutiliser de la logique entre plusieurs composants. Un hook personnalisé est simplement une fonction JavaScript ou TypeScript qui utilise des hooks React internes. Ces hooks personnalisés doivent commencer par le préfixe "use" par convention.
 
 Exemple d'un `hook personnalisé` :
-```bash
+```tsx
 import { useState, useEffect } from 'react';
 
 function useFetchData(url: string) {
@@ -103,7 +103,7 @@ En résumé, gérer l'état dans une application permet de créer des interfaces
 
 
 ### exemple d'utilisation de `useEffect` :
-```bash
+```tsx
 import React, { useEffect, useState } from 'react';
 
 const MyComponent: React.FC = () => {
@@ -143,7 +143,7 @@ Si vous retournez une fonction à partir de `useEffect`, celle-ci sera exécuté
 3. **Avec une dépendance non vide :**
 Si vous fournissez une dépendance non vide, l'effet sera réexécuté chaque fois que la dépendance change. Cela est utile lorsque vous devez effectuer des opérations en réponse à des changements spécifiques dans votre composant (par exemple, lorsqu'une variable d'état change).
 
-```bash
+```tsx
 useEffect(() => {
   // Code à exécuter lorsque `variable` change
 }, [variable]);
@@ -151,7 +151,7 @@ useEffect(() => {
 
 ### Exemples d'utilisation courante :
 **Requêtes réseau :**
-```bash
+```tsx
 useEffect(() => {
   const fetchData = async () => {
     try {
@@ -168,7 +168,7 @@ useEffect(() => {
 
 ```
 **Abonnements à des événements :**
-```bash
+```tsx
 useEffect(() => {
   const handleResize = () => {
     // Code à exécuter lors du redimensionnement de la fenêtre
@@ -187,7 +187,7 @@ useEffect(() => {
 ### autre type d'utilisation possible : `const [user, setUser] = useState<User>({} as User);`
 
 Ce code sert à gérer l'état local d'un composant React en utilisant un objet user de type User. Voici une explication détaillée :
-```bash
+```tsx
 import React, { useState } from 'react';
 
 interface User {
