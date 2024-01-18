@@ -72,7 +72,7 @@ const MyComponent: React.FC = () => {
 
 En résumé, en TSX, un "hook" peut faire référence à des hooks React intégrés ou à des hooks personnalisés, selon le contexte, et ils sont utilisés pour gérer l'état, les effets secondaires et d'autres aspects dans les composants fonctionnels React.
 
-### QUELLE EST L'UTILITE DE LA GESTION DE L'ETAT DES COMPOSANTS ?
+### Quelle est l'utilité de la gestion des différents états des composants ?
 
 Gérer l'état est une partie cruciale du développement d'applications, que ce soit en utilisant TypeScript, React, ou d'autres technologies. L'état dans une application représente les données dynamiques qui peuvent changer au fil du temps en réponse aux interactions de l'utilisateur, aux requêtes réseau, aux mises à jour des données, etc.
 
