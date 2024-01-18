@@ -82,9 +82,6 @@ php artisan queue:work  //Démarre le travail du gestionnaire de file d'attente.
 php artisan env  //Affiche l'environnement actuel.
 ```
 ```bash
-
-```
-```bash
 php artisan config:cache  //Compile les fichiers de configuration en un seul fichier.
 ```
 
