@@ -1,4 +1,4 @@
-1. ### aller dans le conteneur php et ensuite aller dans son terminal :
+1. ### aller dans le conteneur php et ensuite aller dans le terminal de ce dernier :
 ```bash
 docker exec -it invoiceninja-
 ```
