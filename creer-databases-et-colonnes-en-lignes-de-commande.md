@@ -25,7 +25,7 @@ $column = App\Models\DatatableColumn::create([
 $datatable->column()->attach($column)
 ```
 
-> ### en cas de resultat null, c'est normal !
+> **en cas de resultat null, c'est normal !**
 > trouver les éléments visés via cette commande : ```bash $datatable = App\Models\Datatable::find(2); ``` 
 > ne pas oublier de changer le 2 avec l'`ID` de l'objet recherché
 > la colonne est normalement ajoutée
