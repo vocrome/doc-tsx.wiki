@@ -3,7 +3,7 @@
 docker exec -it invoiceninja-
 ```
 
-> **`! attention !`** si besoin de créer une datatable pour ensuite l'associer à une permission  : 
+> **`! attention !`** seulement s'il est nécessaire de créer une datatable pour ensuite l'associer à une permission  : 
 ```bash
 $datatable = App\Models\Datatable::create([  
     'name' => 'Facture Proforma en cours',     
