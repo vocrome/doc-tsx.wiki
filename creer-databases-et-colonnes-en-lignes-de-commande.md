@@ -4,13 +4,13 @@ docker exec -it invoiceninja-
 ```
 
 > **`! attention !`** seulement s'il est nécessaire de créer une datatable pour ensuite l'associer à une permission  : 
-```bash
-$datatable = App\Models\Datatable::create([  
-    'name' => 'Facture Proforma en cours',     
-    'permission' => 'view_datatable_quycfbgkg',
-    'data_source' => 'invoices',
-]);
-```
+>```bash
+>$datatable = App\Models\Datatable::create([  
+>    'name' => 'Facture Proforma en cours',     
+>    'permission' => 'view_datatable_quycfbgkg',
+>    'data_source' => 'invoices',
+>]);
+>```
 > à modifier en conséquence
 
 2. ### créer une nouvelle colonne
